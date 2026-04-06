@@ -5,24 +5,32 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
     <link rel="stylesheet" href="./styles.css" />
-
     <link
       rel="stylesheet"
-      type="text/css"
-      href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
     />
   </head>
-  <body>
+  <body class="flex">
     <header>
-      <img src="" alt="image of the author" class="author-img" />
-      <h1 class="author-title">Varun Kumar</h1>
-      <div class="author-desc">
-        <h2 class="about">About Me</h2>
-        <p class="about-desc">Lorem ipsum</p>
-        <div class="social-icons">
-          <a href="" class="logo"><i class="devicon-github-original"></i></a>
-          <a href="" class="logo"><img src="" alt="logo of gmail" /></a>
-          <a href="" class="logo"><i class="devicon-linkedin-plain"></i></a>
+      <div class="header-container flex">
+        <div class="author-card flex outer-shadow">
+          <img src="./images/pic.jpg" class="author-img" alt="logo of author" />
+          <h1 class="author-title">Varun Kumar</h1>
+        </div>
+        <div class="author-desc flex outer-shadow">
+          <h2 class="about">About Me</h2>
+          <p class="about-desc">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam enim
+            eros, facilisis vel placerat et, congue ornare odio. Etiam dolor
+            nisl, ullamcorper in felis quis, condimentum hendrerit erat. Donec
+            malesuada a justo suscipit maximus. Aliquam dictum neque ac ipsum
+            placerat, ut sagittis ex pretium.
+          </p>
+          <div class="social-icons flex">
+            <a href="https://github.com/VK4041" class="logo" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i></a>
+            <a href="mailto:varunvk4041@gmail.com" class="logo" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-envelope"></i></i></a>
+            <a href="https://www.linkedin.com/in/varun-kumar-5b4916374/" class="logo" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin"></i></a>
+          </div>
         </div>
       </div>
     </header>

@@ -1,0 +1,83 @@
+:root {
+  --base-theme: rgb(24, 151, 255);
+  --light-ground: white;
+  --dark-ground: black;
+}
+
+a {
+  text-decoration: none;
+}
+.author-card {
+  flex: 1;
+  aspect-ratio: 1/1.5;
+  position: relative;
+  overflow: hidden;
+  max-width: 300px;
+}
+.author-desc {
+  flex: 2;
+  background-color: var(--light-ground);
+  margin: 2rem 0;
+  padding: 2rem;
+  flex-direction: column;
+}
+.author-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  object-position: 0% 30%;
+}
+.author-title {
+  position: absolute;
+  bottom: 0;
+  line-height: 0;
+  color: var(--light-ground);
+  width: 100%;
+  text-align: center;
+  background: linear-gradient(to top, rgba(0, 0, 0, 1), transparent);
+}
+.about {
+  color: black;
+  font-size: 2rem;
+  font-weight: 500;
+}
+.about-desc {
+  font-weight: 400;
+  color: rgba(0, 0, 0, 0.7);
+  font-size: 1.2rem;
+  flex: 1;
+}
+
+body {
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: var(--base-theme);
+}
+header,
+main,
+footer {
+  padding: 4rem 8rem;
+}
+img {
+  display: block;
+}
+.social-icons {
+  justify-content: end;
+  gap: 1.5rem;
+}
+.social-icons i {
+  font-size: 2rem;
+  color: var(--base-theme);
+}
+
+.flex {
+  display: flex;
+}
+.outer-shadow {
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+}
