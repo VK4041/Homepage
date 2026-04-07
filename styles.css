@@ -76,11 +76,14 @@ footer {
 img {
   display: block;
 }
-.social-icons {
-  justify-content: end;
+.social-icons,
+.info-pane {
   gap: 1.5rem;
 }
-.social-icons i {
+header .social-icons {
+  justify-content: end;
+}
+header .social-icons i {
   font-size: 2rem;
   color: var(--base-theme);
 }
@@ -101,7 +104,6 @@ img {
   box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
 }
 .card-container {
-  /* justify-content: center; */
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
   grid-auto-rows: 350px;
@@ -126,7 +128,8 @@ img {
 .card-title {
   justify-content: space-between;
 }
-.card-logos {
+.card-logos,
+.phone {
   gap: 1rem;
 }
 .title-text {
@@ -135,6 +138,25 @@ img {
 }
 .card-desc {
   font-size: 1rem;
+}
+footer {
+  background-color: var(--base-theme);
+}
+.info-pane {
+  flex-direction: column;
+}
+.info-pane * {
+  color: var(--light-ground);
+}
+.info-pane .social-icons i {
+  font-size: 2rem;
+  color: var(--dark-ground);
+}
+.info-pane .social-icons {
+  justify-content: start;
+}
+.info-header {
+  color: var(--light-ground);
 }
 /* Styles for tablet screen size*/
 @media (max-width: 1024px) {
