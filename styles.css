@@ -31,6 +31,9 @@ a {
   display: block;
   object-position: 0% 30%;
 }
+main {
+  flex-direction: column;
+}
 .author-title {
   box-sizing: border-box;
   font-size: clamp(2rem, 3vw, 2.5rem);
@@ -72,7 +75,7 @@ header {
 header,
 main,
 footer {
-  padding: 4rem 8rem;
+  padding: 6rem 8rem;
 }
 img {
   display: block;
@@ -106,7 +109,7 @@ header .social-icons i {
 }
 .card-container {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
   grid-auto-rows: 350px;
   gap: 2rem;
 }
@@ -179,8 +182,58 @@ footer {
   .header-container {
     position: relative;
   }
+  .card-container {
+    justify-content: center;
+  }
 }
 
 /*Styles for mobile screen size*/
 @media (max-width: 768px) {
+  header {
+    transform: none;
+    padding: 0;
+  }
+  main,
+  footer {
+    padding: 1rem;
+    align-items: stretch;
+  }
+  .header-container {
+    transform: none;
+    flex-direction: column;
+    align-items: center;
+  }
+  .info-header {
+    text-align: center;
+  }
+  .info-pane .social-icons {
+    justify-content: center;
+  }
+  .card-container {
+    padding: 0;
+  }
+  .card {
+    width: 80%;
+    margin: 0 auto;
+    flex: 1;
+  }
+  .author-desc {
+    box-shadow: none;
+    align-items: center;
+    padding: 1rem;
+    width: 100%;
+  }
+  .about-desc {
+    max-width: 40ch;
+  }
+  .author-title {
+    left: 50%;
+    top: auto;
+    bottom: 0;
+    white-space: wrap;
+    font-size: clamp(2rem, 5vw, 2.5rem);
+  }
+  .author-desc {
+    margin: 0;
+  }
 }
